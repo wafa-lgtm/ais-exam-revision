@@ -1,5 +1,7 @@
 # AIS exam revision
 
+**Open the site:** https://wafa-lgtm.github.io/ais-exam-revision/
+
 A free, interactive revision site for the **Administration of Information Systems** (AIS) module. It is made for third-year computer science students (Licence, L3 ISIL) who want to understand the module and prepare for the exam.
 
 It does more than say "right" or "wrong". Every option is explained, with a hint when you are stuck and a simpler example when you still don't understand.
