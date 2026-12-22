@@ -68,4 +68,4 @@ It is built with plain HTML, CSS and JavaScript, with no framework or build step
 
 ## Please note
 
-The site and its questions were made with the help of Claude (AI), from the course slides, tutorials and classes. They are not real exam questions, and they may contain mistakes. If something differs from what your teacher says, follow your teacher.
+The site and its questions were made with AI assistance, from the course slides, tutorials and classes. They are not real exam questions, and they may contain mistakes. If something differs from what your teacher says, follow your teacher.
