@@ -6,6 +6,14 @@ A free, interactive revision site for the **Administration of Information System
 
 It does more than say "right" or "wrong". Every option is explained, with a hint when you are stuck and a simpler example when you still don't understand.
 
+![Home screen with the five exam parts](docs/screenshots/home.png)
+
+## The problem
+
+A quiz that only says "right" or "wrong" does not help a student who misunderstood the course. Here, every option is explained, wrong or guessed answers come back the same day, and drawing exercises can be compared with a solution.
+
+![After an answer, each option says why it is right or wrong](docs/screenshots/feedback.png)
+
 ## What you can study
 
 | Part | What you learn | Questions |
@@ -50,7 +58,13 @@ There is nothing to install. Your progress is saved only in the browser you use.
 | `draw.js` | The diagrams |
 | `app.js` | How the quiz works |
 
-It is built with plain HTML, CSS and JavaScript.
+It is built with plain HTML, CSS and JavaScript, with no framework or build step. The questions live in data files, apart from the code. For each question, the browser stores a review step and the next date it is due.
+
+## Testing and known limitations
+
+- There are no automated tests. The site was opened in Chromium at desktop and phone sizes, without errors.
+- Progress stays in one browser. Clearing its data deletes it.
+- Drawings are compared by eye. The site does not mark them.
 
 ## Please note
 
