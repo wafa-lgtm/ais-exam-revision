@@ -83,9 +83,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(d.a){save();quiz(v);if(d.a==='next'||d.a==='back')up()}});
 document.addEventListener('change',e=>{const i=e.target.dataset.c;if(i===undefined)return;const x=EX.find(x=>x.k===view()&&x.id===path()[2]),p=px(x.id);p.c=p.c.filter(n=>n!==+i);if(e.target.checked)p.c.push(+i);save();$('ckn').textContent=ckText(x)});
 addEventListener('hashchange',()=>go());
-addEventListener('claude:export',e=>{if($('opts'))e.detail.setRows('#opts',all.map(q=>({Part:q.ch.n,Question:q.q,Answer:q.o[0][0],Why:q.o[0][1]})))});
 const boot=d=>{let o=d&&d.log?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY));
   if(!o){const w=JSON.parse(localStorage.getItem('ais-ch1-v1'));if(w&&w.log){o={log:{},runs:{},bw:false};for(const k in w.log)o.log['c1-'+k.slice(1)]=w.log[k]?{b:1,d:today()+1}:{b:0,d:today()}}}}catch(e){}
  if(o&&o.log&&o.runs)S=o;go()};
-const hot=window.claude&&window.claude.hot;hot&&hot.snapshot&&hot.snapshot(()=>S);hot&&hot.ready?hot.ready(boot):boot(hot&&hot.data);
+boot();
 }
