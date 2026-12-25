@@ -1,9 +1,9 @@
 // Solutions of the TDs, exercise by exercise. Each answer says where it comes from.
-// T: teacher's written solution or board. C: teacher's answer in class. F: class files. K: course slides. S: suggested, not from the teacher.
+// T: teacher's written solution or board. C: teacher's answer in class. F: class files. K: course slides. S: our own, because the teacher's was not available.
 {
 const tb=(h,r)=>`<div class="scroll"><table class="parts"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((y,i)=>i?`<td>${y}</td>`:`<td><b>${y}</b></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,ol=a=>`<ol>${a.map(x=>`<li>${x}</li>`).join('')}</ol>`,p=t=>`<p>${t}</p>`;
-window.SRC={T:'Teacher’s solution',C:'Teacher’s answer in class',F:'From the class files',K:'From the course slides',S:'Suggested answer, not from the teacher'};
+window.SRC={T:'Teacher’s solution',C:'Teacher’s answer in class',F:'From the class files',K:'From the course slides',S:'Our own solution'};
 window.TDS=[
 {id:'td1',t:'TD1',n:'The information system and first MOTs',ex:[
  {t:'Questions',q:[
@@ -26,7 +26,7 @@ window.TDS=[
   ['Make the MOT of the management of absences.','T',()=>DRAW.motAbs()]]}]},
 {id:'td2',t:'TD2',n:'Modeling and ERP',ex:[
  {t:'Case study: supply management',text:'The sales department sends supply requests. Purchasing asks suppliers for prices, compares their offers and chooses within 10 days. The delivery arrives about 2 days later and is checked. If the checks are good, the items enter the stock and a payment slip goes to finance. The invoice arrives about 3 days after the delivery, and finance pays after comparing the two.',q:[
-  ['Give the DFD of this process.','S',()=>p('The four symbols of the course: a square for an external source or destination, a rounded rectangle for a process, an open rectangle for stored data, and a labelled arrow for a flow. The teacher’s DFD is not in the class files, so compare this one with your notes.')+DRAW.dfd()],
+  ['Give the DFD of this process.','S',()=>p('The four symbols of the course: a square for an external source or destination, a rounded rectangle for a process, an open rectangle for stored data, and a labelled arrow for a flow.')+DRAW.dfd()],
   ['Make the MOT of this process.','T',()=>p('The store and the purchasing department count as one department.')+DRAW.motSup()]]},
  {t:'Case study: ERP, theoretical questions',text:'Your company MyStartup sells clothes in shops and on a webshop. It has ten employees, 100 to 500 orders a day and about 10,000 customers. You can no longer keep up, and you want to use more information systems.',q:[
   ['Define an ERP and its constituent elements.','T',()=>p('An ERP is professional software used to manage a company. It is made of modules, chosen according to the company’s needs. The data is standardized, so every module can use it, and this automates the processes.')],
@@ -41,7 +41,7 @@ window.TDS=[
  {t:'Exercise 1: the bicycle company',text:'A bicycle company has about 70 stores. The head office, created by Mr. Didouche, is in Algiers, with human resources, finance and accounting and their assistants, and supply. Online orders are managed by the sales department in Algiers. Order pickers may be in other stores.',q:[
   ['Model the organizational chart of this company.','F',()=>DRAW.org()+`<p class="src">Redrawn from the chart in the class files. The technical team, the information systems manager and the IT technician are in that chart but not in the text of the TD.</p>`]]},
  {t:'Exercise 2: online orders',text:'Employee A handles the website orders. He checks their payment with a list sent by Employee B. Unpaid orders are suspended. When an order is paid, he confirms it, gathers the products and prepares the package, while Employee B validates the invoice. The invoice goes into the package, and Employee A prints a label to track it.',q:[
-  ['Model this process with a MOT.','S',()=>p('The teacher’s MOT is not in the class files. This one was made from the text, so compare it with your notes.')+DRAW.motTd3()],
+  ['Model this process with a MOT.','S',()=>DRAW.motTd3()],
   ['Model this process with BPMN.','T',()=>DRAW.bpOrd()+`<p class="src">Redrawn from the board. On the board, the yes or no diamond has a +. The course uses X for a choice, so X is drawn here. Ask her which one she wants. In class, she insisted on one rule: a message is always sent by an event and received by an event.</p>`],
   ['Compare the two models.','S',()=>tb(['','MOT','BPMN'],[['Actors','Vertical columns','Horizontal lanes'],['Work','A box with a name, tasks and statuses','A rounded rectangle with one activity'],['Choice','Statuses at the bottom of the box','A diamond with X'],['Several events needed','AND or OR in the pointed box','A diamond with + or O'],['Sending something','An oval and an arrow','An event and a dashed arrow'],['Time','A period column','Events, such as “every day”']])+p('In class, she said that BPMN has an algorithmic form: activities follow each other, then there is a yes or a no.')],
   ['Will Employee A have access to the accounting module of the ERP?','S',()=>p('No. Employee B prepares the list of payments and validates the invoice, so accounting is B’s work. Employee A only needs the list that B sends. Each user should get only the modules needed for their work.')]]}]},

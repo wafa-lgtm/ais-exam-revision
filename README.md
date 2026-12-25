@@ -44,7 +44,12 @@ Each solution says where it comes from: the course, a TD, or written for this si
 
 ## TD solutions
 
-The **TD solutions** page follows TD1 to TD6 question by question. Each answer has a label: the teacher's solution, an answer given in class, the course slides, or a suggested answer when no official one was available.
+The **TD solutions** page follows TD1 to TD6 question by question. Each answer has a label: the teacher's solution, an answer given in class, the course slides, or "Our own solution". Only 8 of the 43 answers are our own, because the teacher's solution for those questions was not available.
+
+## PDFs to print
+
+- [Chapter 1 study guide](pdf/chapter-1-study-guide.pdf): 11 pages with five lessons and 12 questions
+- [MOT practice](pdf/mot-practice.pdf): 7 pages with the shapes, the method and two exercises with solutions
 
 ## Help with English
 
@@ -76,6 +81,7 @@ There is nothing to install. Your progress is saved only in the browser you use.
 | File | Content |
 |---|---|
 | `index.html` | The page |
+| `pdf/` | The two PDFs |
 | `style.css` | Colours and layout |
 | `data-chapter1.js` | Chapter 1 questions |
 | `data.js` | The other questions, memory tricks and one-page sheets |
