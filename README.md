@@ -46,6 +46,10 @@ Each solution says where it comes from: the course, a TD, or written for this si
 
 The **TD solutions** page follows TD1 to TD6 question by question. Each answer has a label: the teacher's solution, an answer given in class, the course slides, or a suggested answer when no official one was available.
 
+## Help with English
+
+Every question, guide and exercise has a **Translate** button. It lists the difficult words on that page in French or Arabic, with a simple meaning. Nothing is translated until you tap it. Before you answer a question, only the translation is shown, so the meaning does not give the answer away. The **Words** page has all 135 words and a search box.
+
 ## How it works
 
 1. **Choose a part.** Each one has its own colour and a memory trick.
@@ -75,6 +79,7 @@ There is nothing to install. Your progress is saved only in the browser you use.
 | `style.css` | Colours and layout |
 | `data-chapter1.js` | Chapter 1 questions |
 | `data.js` | The other questions, memory tricks and one-page sheets |
+| `words.js` | The words in English, French and Arabic |
 | `tds.js` | The solutions of the six TDs |
 | `practice.js` | How each diagram works, and the exercises |
 | `draw.js` | The diagrams |
