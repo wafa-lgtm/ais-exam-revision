@@ -24,14 +24,30 @@ A quiz that only says "right" or "wrong" does not help a student who misundersto
 | **SWOT** | Sorting strengths, weaknesses, opportunities and threats; strategic or operational management | 41 |
 | **Ishikawa** | Finding the causes of a problem with the 5 Ms (fishbone diagram) | 26 |
 
-That makes 136 questions, many of them based on tutorial (TD) exercises.
+That makes 136 questions and 24 exercises, many of them based on tutorials (TD).
+
+## Learn the diagrams, then practise
+
+MOT, BPMN, SWOT and Ishikawa each have a **How it works** page: every shape, what to write inside it, and the rules. For MOT and BPMN, a small example is built step by step.
+
+![How a MOT works](docs/screenshots/how-it-works.png)
+
+The **Practice** pages have three kinds of exercises:
+
+| Kind | Where | What you do |
+|---|---|---|
+| Draw | MOT, BPMN | Read the text, draw on paper, ask for hints, then open the solution and tick a checklist |
+| Sort | SWOT, Ishikawa | Choose a box or a bone on the screen, then see your mistakes and the finished diagram |
+| Write | Chapter 1 | Answer, then compare with the class answer |
+
+Each solution says where it comes from: the course, a TD, or written for this site.
 
 ## How it works
 
 1. **Choose a part.** Each one has its own colour and a memory trick.
 2. **Say it first.** Answer a few questions aloud before you see the answers.
 3. **Take the quiz.** Use hints, and read why each option is right or wrong.
-4. **Draw on paper, then compare.** MOT, BPMN, SWOT and Ishikawa have exercises with solutions. For MOT, BPMN and Ishikawa, "Exam view" shows the drawing in black and white.
+4. **Practise.** Do the exercises on paper or on screen, then compare with the solution. For MOT, BPMN and Ishikawa, "Exam view" shows the drawing in black and white.
 5. **Come back.** Wrong and guessed answers return the same day. Correct ones return after 1, 3 and 7 days.
 6. **Mix all five parts** before the exam.
 
@@ -55,6 +71,7 @@ There is nothing to install. Your progress is saved only in the browser you use.
 | `style.css` | Colours and layout |
 | `data-chapter1.js` | Chapter 1 questions |
 | `data.js` | The other questions, memory tricks and one-page sheets |
+| `practice.js` | How each diagram works, and the exercises |
 | `draw.js` | The diagrams |
 | `app.js` | How the quiz works |
 
@@ -64,7 +81,7 @@ It is built with plain HTML, CSS and JavaScript, with no framework or build step
 
 - There are no automated tests. The site was opened in Chromium at desktop and phone sizes, without errors.
 - Progress stays in one browser. Clearing its data deletes it.
-- Drawings are compared by eye. The site does not mark them.
+- Paper drawings are checked by the student with a checklist. The site does not mark them.
 
 ## Please note
 
