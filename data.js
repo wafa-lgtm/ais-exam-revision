@@ -46,7 +46,7 @@ const SWOT=[
 [0,'From whose point of view do you decide if a point is positive?','Put yourself in someone’s place.','Better home screens are great for families, but bad for the cinema.',['The company being analysed','She says: put yourself in the place of the company.'],['The customers','Something good for customers can be bad for the company.'],['The competitors','What is good for them is often a threat.'],['The whole population','She corrects exactly this mistake in class.']],
 [0,'What do you do with threats in the course?','You can’t remove them, because they are external.','You can’t stop the rain, but you can take an umbrella.',['Work around them, using strengths and opportunities','Maximize strengths, minimize weaknesses, exploit opportunities, bypass threats.'],['Maximize them','You maximize strengths.'],['Ignore them','The analysis exists to prepare for them.'],['Turn them into weaknesses','Threats are external and weaknesses are internal.']],
 [0,'What are the three steps of the strategic management process?','First look, then decide, then act.','A doctor examines, chooses a treatment, then applies it.',['Diagnosis, choice, deployment','SWOT belongs to the first step.'],['Choice, diagnosis, deployment','You can’t choose before you know your position.'],['Input, processing, storage','These are technological functions of an IS.'],['Strength, weakness, threat','These are parts of SWOT, which is only the diagnosis.']],
-ci('Hosting festivals and debates, location near the historical and cultural center',2,'Your teacher counts it as external: the center brings people who may enter the cinema.','People come for the center and then see the cinema.'),
+Object.assign(ci('Hosting festivals and debates, location near the historical and cultural center',2,'It happens around the cinema and brings people. Careful: she gave this answer to one group, and “Strength” to another group, because the location belongs to the cinema. In the exam, write your reason.','People come for the center and then see the cinema.'),{alt:'Strength'}),
 ci('The general decline in purchasing power',3,'It affects everyone, not only this cinema, and it is bad for it.','When people have less money, they go out less.'),
 ci('Original programming, focused on a country or a director',0,'The cinema chooses its own program, and it is original.','It is something the cinema does well.'),
 ci('Possible subsidies from the city and region',2,'The money comes from outside, and it helps the cinema.','Someone outside may help you pay.'),
@@ -114,6 +114,7 @@ re('A new competitor nearby',2,'It is outside, around the restaurant.','The stre
 re('Aging furniture in the dining room',3,'Furniture is equipment.','Chairs and tables are things you use.'),
 re('Staff with an unsuitable attitude',4,'It is about people’s behavior.','The waiter is rude.')
 ];
+SWOT.forEach(q=>{if(q.alt)q.o.forEach(o=>{if(o[0]===q.alt)o[1]='She gave this answer to one group: the location belongs to the cinema, and it is good. To another group, she said opportunity.'})});
 const norm=(p,a)=>a.map((x,i)=>Array.isArray(x)?{id:p+i,g:x[0],q:x[1],hint:x[2],easy:x[3],o:x.slice(4)}:{...x,id:p+i});
 window.CH=[
 {k:'chapter-1',n:'Chapter 1',t:'Information systems',exam:'Small multiple-choice part',g:['What an IS is','Informational','Technological','Organizational','MOT and ERP'],Q:norm('c1-',CH1),
