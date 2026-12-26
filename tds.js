@@ -26,7 +26,7 @@ window.TDS=[
   ['Make the MOT of the management of absences.','T',()=>DRAW.motAbs()]]}]},
 {id:'td2',t:'TD2',n:'Modeling and ERP',ex:[
  {t:'Case study: supply management',text:'The sales department sends supply requests. Purchasing asks suppliers for prices, compares their offers and chooses within 10 days. The delivery arrives about 2 days later and is checked. If the checks are good, the items enter the stock and a payment slip goes to finance. The invoice arrives about 3 days after the delivery, and finance pays after comparing the two.',q:[
-  ['Give the DFD of this process.','S',()=>p('The four symbols of the course: a square for an external source or destination, a rounded rectangle for a process, an open rectangle for stored data, and a labelled arrow for a flow.')+DRAW.dfd()],
+  ['Give the DFD of this process.','S',()=>p('The four symbols of the course: a square for an external source or destination, a rounded rectangle for a process, an open rectangle for stored data, and a labelled arrow for a flow.')+DRAW.dfd(),'Not in the exam'],
   ['Make the MOT of this process.','T',()=>p('The store and the purchasing department count as one department.')+DRAW.motSup()]]},
  {t:'Case study: ERP, theoretical questions',text:'Your company MyStartup sells clothes in shops and on a webshop. It has ten employees, 100 to 500 orders a day and about 10,000 customers. You can no longer keep up, and you want to use more information systems.',q:[
   ['Define an ERP and its constituent elements.','T',()=>p('An ERP is professional software used to manage a company. It is made of modules, chosen according to the company’s needs. The data is standardized, so every module can use it, and this automates the processes.')],

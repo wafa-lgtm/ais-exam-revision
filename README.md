@@ -6,7 +6,7 @@ A free, interactive revision site for the **Administration of Information System
 
 It does more than say "right" or "wrong". Every option is explained, with a hint when you are stuck and a simpler example when you still don't understand.
 
-![Home screen with the five exam parts](docs/screenshots/home.png)
+![Home screen with the eight parts](docs/screenshots/home.png)
 
 ## The problem
 
@@ -23,8 +23,17 @@ A quiz that only says "right" or "wrong" does not help a student who misundersto
 | **BPMN** | Modeling a process with events, activities, gateways and messages | 17 |
 | **SWOT** | Sorting strengths, weaknesses, opportunities and threats; strategic or operational management | 41 |
 | **Ishikawa** | Finding the causes of a problem with the 5 Ms (fishbone diagram) | 26 |
+| **Urbanization** | Organizing an information system like a city: zones, software bus, four views, four stages | 23 |
+| **Strategy** | Strategic management, SWOT actions, and the four modes of IS alignment | 22 |
+| **ERP and modeling** | Processes, modeling techniques, and one software for the whole company | 21 |
 
-That makes 136 questions and 24 exercises, many of them based on tutorials (TD).
+That makes 202 questions and 35 exercises, many of them based on tutorials (TD).
+
+The DFD and CMS chapters are not covered, because the teacher announced that they are not in the exam. The site still has one DFD in the TD2 solutions, with a label.
+
+## Read the course
+
+Chapter 1, Urbanization, Strategy, and ERP and modeling each have a **Course** page: short lessons in simple English, with tables and redrawn diagrams, followed by questions, exercises and a one-page summary.
 
 ## Learn the diagrams, then practise
 
@@ -37,8 +46,8 @@ The **Practice** pages have three kinds of exercises:
 | Kind | Where | What you do |
 |---|---|---|
 | Draw | MOT, BPMN | Read the text, draw on paper, ask for hints, then open the solution and tick a checklist |
-| Sort | SWOT, Ishikawa | Choose a box or a bone on the screen, then see your mistakes and the finished diagram |
-| Write | Chapter 1 | Answer, then compare with the class answer |
+| Sort | SWOT, Ishikawa, Urbanization, Strategy, ERP | Choose a box or a bone on the screen, then see your mistakes and the finished diagram |
+| Write | Chapter 1, Urbanization, Strategy, ERP | Answer, then compare with the class or course answer |
 
 Each solution says where it comes from: the course, a TD, or written for this site.
 
@@ -53,7 +62,7 @@ The **TD solutions** page follows TD1 to TD6 question by question. Each answer h
 
 ## Help with English
 
-Every question, guide and exercise has a **Translate** button. It lists the difficult words on that page in French or Arabic, with a simple meaning. Nothing is translated until you tap it. Before you answer a question, only the translation is shown, so the meaning does not give the answer away. The **Words** page has all 135 words and a search box.
+Every question, guide and exercise has a **Translate** button. It lists the difficult words on that page in French or Arabic, with a simple meaning. Nothing is translated until you tap it. Before you answer a question, only the translation is shown, so the meaning does not give the answer away. The **Words** page has all 155 words and a search box.
 
 ## How it works
 
@@ -62,7 +71,7 @@ Every question, guide and exercise has a **Translate** button. It lists the diff
 3. **Take the quiz.** Use hints, and read why each option is right or wrong.
 4. **Practise.** Do the exercises on paper or on screen, then compare with the solution. For MOT, BPMN and Ishikawa, "Exam view" shows the drawing in black and white.
 5. **Come back.** Wrong and guessed answers return the same day. Correct ones return after 1, 3 and 7 days.
-6. **Mix all five parts** before the exam.
+6. **Mix all the parts** before the exam.
 
 ## Why it works this way
 
@@ -86,6 +95,7 @@ There is nothing to install. Your progress is saved only in the browser you use.
 | `data-chapter1.js` | Chapter 1 questions |
 | `data.js` | The other questions, memory tricks and one-page sheets |
 | `words.js` | The words in English, French and Arabic |
+| `courses.js` | The courses, and the questions of the last three parts |
 | `tds.js` | The solutions of the six TDs |
 | `practice.js` | How each diagram works, and the exercises |
 | `draw.js` | The diagrams |

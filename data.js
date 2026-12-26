@@ -1,4 +1,4 @@
-// The five exam parts. Questions: [group, question, hint, simpler explanation, [option, why]...], correct option first.
+// Questions of the MOT, BPMN, SWOT and Ishikawa parts: [group, question, hint, simpler explanation, [option, why]...], correct option first.
 {
 const MOT=[
 [0,'“Purchase order” appears in a MOT. Which shape is it?','Can you send it to someone?','You can put a purchase order in an envelope, so it is an oval.',['Oval','It is a document that is sent, so it is a result or an event.'],['Box','A box is work someone does, such as “Choose a supplier”.'],['Column','A column is an actor, such as the supplier.'],['Small pointed box','That shape only holds a condition, such as AND.']],
