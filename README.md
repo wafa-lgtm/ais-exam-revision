@@ -23,11 +23,11 @@ A quiz that only says "right" or "wrong" does not help a student who misundersto
 | **BPMN** | Modeling a process with events, activities, gateways and messages | 17 |
 | **SWOT** | Sorting strengths, weaknesses, opportunities and threats; strategic or operational management | 41 |
 | **Ishikawa** | Finding the causes of a problem with the 5 Ms (fishbone diagram) | 26 |
-| **Urbanization** | Organizing an information system like a city: zones, software bus, four views, four stages | 23 |
+| **Urbanization** | Organizing an information system like a city: zones, software bus, four views, four stages, the RUTH bank | 27 |
 | **Strategy** | Strategic management, SWOT actions, and the four modes of IS alignment | 22 |
 | **ERP and modeling** | Processes, modeling techniques, and one software for the whole company | 21 |
 
-That makes 202 questions and 35 exercises, many of them based on tutorials (TD).
+That makes 206 questions and 37 exercises, many of them based on tutorials (TD).
 
 The DFD and CMS chapters are not covered, because the teacher announced that they are not in the exam. The site still has one DFD in the TD2 solutions, with a label.
 
@@ -53,7 +53,7 @@ Each solution says where it comes from: the course, a TD, or written for this si
 
 ## TD solutions
 
-The **TD solutions** page follows TD1 to TD6 question by question. Each answer has a label: the teacher's solution, an answer given in class, the course slides, or "Our own solution". Only 8 of the 43 answers are our own, because the teacher's solution for those questions was not available.
+The **TD solutions** page follows TD1 to TD6 question by question. Each answer has a label: the teacher's solution, an answer given in class, the course slides, or "Our own solution". Only 5 of the 43 answers are our own, because the teacher's solution for those questions was not available.
 
 ## PDFs to print
 
@@ -62,7 +62,7 @@ The **TD solutions** page follows TD1 to TD6 question by question. Each answer h
 
 ## Help with English
 
-Every question, guide and exercise has a **Translate** button. It lists the difficult words on that page in French or Arabic, with a simple meaning. Nothing is translated until you tap it. Before you answer a question, only the translation is shown, so the meaning does not give the answer away. The **Words** page has all 155 words and a search box.
+Every question, guide and exercise has a **Translate** button. It lists the difficult words on that page in French or Arabic, with a simple meaning. Nothing is translated until you tap it. Before you answer a question, only the translation is shown, so the meaning does not give the answer away. The **Words** page has all 160 words and a search box.
 
 ## How it works
 
