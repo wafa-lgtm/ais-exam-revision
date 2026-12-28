@@ -29,7 +29,7 @@ A quiz that only says "right" or "wrong" does not help a student who misundersto
 
 That makes 206 questions and 37 exercises, many of them based on tutorials (TD).
 
-The DFD and CMS chapters are not covered, because the teacher announced that they are not in the exam. The site still has one DFD in the TD2 solutions, with a label.
+The DFD and CMS chapters are not covered, because the teacher announced that they are not included in the January 2027 exam. Every mention of the DFD has the label "Not included in the January 2027 exam", such as the DFD in the TD2 solutions.
 
 ## Read the course
 

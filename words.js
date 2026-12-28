@@ -64,7 +64,7 @@ window.WORDS=[
 ['Diagrams','oval','ovals?','A round, long shape, like an egg.','ellipse, ovale','Une forme ronde et allongée, comme un œuf.','الشكل البيضوي','شكل مستدير وممدود مثل البيضة.'],
 ['Diagrams','arrow','arrows?','A line that shows a direction.','flèche','Un trait qui montre une direction.','السهم','خط يدل على اتجاه.'],
 ['Diagrams','dashed','dashed','Made of small separate lines: - - -','en pointillés','Fait de petits traits séparés : - - -','متقطّع','مكوّن من خطوط صغيرة منفصلة: - - -'],
-['Diagrams','data flow diagram (DFD)','DFDs?|data flow diagrams?','A drawing that shows where data comes from and where it goes.','diagramme de flux de données','Un dessin qui montre d’où viennent les données et où elles vont.','مخطط تدفق البيانات','رسم يبيّن من أين تأتي البيانات وإلى أين تذهب.'],
+['Diagrams','data flow diagram (DFD)','DFDs?|data flow diagrams?','A drawing that shows where data comes from and where it goes. Not included in the January 2027 exam.','diagramme de flux de données','Un dessin qui montre d’où viennent les données et où elles vont. Pas à l’examen de janvier 2027.','مخطط تدفق البيانات','رسم يبيّن من أين تأتي البيانات وإلى أين تذهب. غير مدرج في امتحان جانفي 2027.'],
 ['Diagrams','organizational chart','organizational charts?','A drawing of who works under whom.','organigramme','Un dessin qui montre qui dépend de qui.','الهيكل التنظيمي','رسم يبيّن من يعمل تحت إشراف من.'],
 ['Diagrams','cause','causes?','The reason why something happens.','cause','La raison pour laquelle une chose arrive.','السبب','ما يجعل الشيء يحدث.'],
 ['Diagrams','effect','effects?','What happens because of a cause.','effet','Ce qui arrive à cause d’une cause.','الأثر (النتيجة)','ما يحدث نتيجة سبب معيّن.'],
